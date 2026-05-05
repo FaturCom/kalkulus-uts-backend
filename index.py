@@ -74,4 +74,4 @@ def hitung_implementasi(data: nilai_ekstream):
     p_opt = sp.solve(L1, var)
     for val in p_opt:
         l = 10 - val
-        return { "fungsi" : str(fungsi), "L1" : str(L1), "p_opt" : str(p_opt), "l" : str(l), "p" : str(val)}
+        return {"hasil" : f"Nilai p: {val}, Nilai l: {l}"}
